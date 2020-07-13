@@ -4,3 +4,7 @@ pip install --trusted-host pypi.org --trusted-host files.pythonhosted.org --upgr
 
 
 pip install --trusted-host pypi.org --trusted-host files.pythonhosted.org html
+
+Command to pin the dependencies from virtual environment
+
+pip freeze > requirements.txt
